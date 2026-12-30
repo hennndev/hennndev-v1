@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -1 52 48">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #f6f3ea; --paper: #17181a; }
+    }
+  </style>
+  <g id="emblem" stroke="var(--paper, #f8f7f2)" stroke-linejoin="round" fill="var(--ink, #1b1b19)">
+    <ellipse cx="23" cy="23" rx="24" ry="7" transform="rotate(-31 23 23)" fill="none" stroke="var(--ink, #1b1b19)" stroke-width="1.8"/>
+    <path stroke-width="3" paint-order="stroke" d="M15 3h8l-2.6 13.2c2.6-2.8 5.4-4.2 9.2-4.2 6 0 9.7 4 8.2 11.4L34.7 40h-8.1l3-15.6c.8-4.2-1-5.6-3.8-5.6-3.4 0-6.1 2.7-6.9 6.7L16.1 40H8.2Z"/>
+    <path transform="rotate(-31 23 23)" stroke-width="3" paint-order="stroke" d="M-1 23a24 7 0 0 0 48 0C46 36 0 36-1 23Z"/>
+  </g>
+  <circle cx="43.57" cy="10.64" r="5.2" fill="#ff5023" stroke="var(--paper, #f8f7f2)" stroke-width="1.5"/>
+</svg>

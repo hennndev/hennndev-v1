@@ -1,0 +1,76 @@
+html.lenis { scroll-behavior: auto; }
+.scroll-progress {
+  height: 3px;
+  position: fixed;
+  z-index: 12;
+  top: 0;
+  inset-inline: 0;
+  pointer-events: none;
+  background: var(--orange);
+  transform-origin: 0 50%;
+}
+.kinetic-title { overflow: clip; overflow-clip-margin: .11em; }
+.kinetic-title > span { display: inline-block; transform-origin: 0 100%; }
+.print-frame { position: relative; pointer-events: none; }
+.print-frame > div { transform-origin: 50% 80%; }
+.hero { clip-path: inset(-5% -50vw 0); }
+.hero h1 { transform-origin: left center; }
+.drift { position: relative; }
+.hero-foot { position: relative; }
+.lab { overflow: clip; }
+.transfer { margin-bottom: 16px; }
+.transfer strong { color: var(--success); }
+.transfer .conflict { color: var(--accent-text); }
+.transfer .mono { letter-spacing: .01em; }
+.ledger-art { position: relative; pointer-events: none; }
+.orbiter {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  inset: 0;
+  background: none;
+  pointer-events: none;
+}
+.orbiter .object { width: 40%; filter: drop-shadow(3px 8px 0 #1b1b1930); }
+.route { position: relative; }
+.route > span { flex: 1; }
+.route:hover .arrow { color: var(--accent-text); }
+.route-progress {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  transform-origin: left;
+  background: var(--orange);
+}
+@media (min-width: 960px) and (min-height: 700px) and (prefers-reduced-motion: no-preference) {
+  .systems { min-height: 260svh; padding-block: 0; overflow: clip; }
+  .systems-layout {
+    position: sticky;
+    top: var(--header);
+    min-height: calc(100svh - var(--header));
+    padding-block: 3svh;
+  }
+  .systems-copy h2 { font-size: min(5vw, 7.8svh, 80px); }
+  .systems-copy p { margin-block: .9em 1.3em; font-size: clamp(16px, 2.05svh, 21px); }
+  .systems .route { padding-block: clamp(9px, 1.55svh, 18px); font-size: clamp(14px, 1.85svh, 18px); }
+  .systems .route strong { font-size: 1.25em; }
+  .systems .ledger-art { max-width: 84svh; }
+}
+@media (max-width: 850px) {
+  .ledger-art { overflow: visible; }
+  .systems { overflow: clip; }
+}
+@media (max-width: 400px) {
+  .experiment .pill { padding-inline: 14px; gap: 9px; margin-right: 0; font-size: 14px; }
+  .transfer .mono { font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kinetic-title > span, .print-frame > div, .experiment, .role, .drift, .hero h1, .hero .period,
+  .ledger-art, .ledger-satellites, .globe-grid, .contact-main h2 {
+    transform: none !important;
+    clip-path: none !important;
+    opacity: 1 !important;
+  }
+}

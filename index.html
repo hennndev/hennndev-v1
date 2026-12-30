@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f8f7f2" />
+    <script>
+      // Apply a saved preference before the first paint, including on intro reloads.
+      {
+        const root = document.documentElement
+        try {
+          const theme = localStorage.getItem('theme')
+          if (theme === 'dark' || theme === 'light') root.style.colorScheme = theme
+        } catch {}
+        root.dataset.theme = root.style.colorScheme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      }
+    </script>
+    <meta name="description" content="Hendra Adriyanto Permana Putra, software engineer and owner of Linggatech in Indonesia. Commerce products for Komerce and business tools integrated with Accurate Online." />
+    <meta name="author" content="Hendra Adriyanto Permana Putra" />
+    <meta property="og:title" content="Hendra Adriyanto Permana Putra — Software Engineer" />
+    <meta property="og:description" content="Explore my work on Komplace, Komed, Komstore, WMS, 126 POS, ApprovalHub, Accurate Migration and Shanza Florist." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/mark.svg" />
+    <link rel="preload" as="image" href="/astronaut.webp" />
+    <title>Hendra Adriyanto Permana Putra — Software Engineer</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <h1>Hendra Adriyanto Permana Putra</h1>
+      <p>Software Engineer · Owner of <a href="https://linggatech.com/">Linggatech</a> · Indonesia</p>
+      <a href="https://www.linkedin.com/in/hendraapp/">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/hendraapp/">LinkedIn</a>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
