@@ -17,6 +17,7 @@
   font-family: 'Geist Variable', Arial, sans-serif;
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
   scroll-behavior: smooth;
   scroll-padding-top: var(--header);
 }
@@ -33,7 +34,8 @@
 }
 * { box-sizing: border-box; }
 body, h1, h2, h3, p { margin: 0; }
-body { overflow-x: clip; }
+/* Clip moving artwork before it widens the viewport, keeping sticky elements on the page scroll. */
+#root { overflow-x: clip; }
 body::after {
   content: '';
   position: fixed;
